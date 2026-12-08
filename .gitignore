@@ -1,0 +1,12 @@
+# Local personal data — do not publish
+data/*.json
+!data/.gitkeep
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
